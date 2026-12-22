@@ -1,6 +1,7 @@
 # go-ffmpeg
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/donghquinn/go-ffmpeg.svg)](https://pkg.go.dev/github.com/donghquinn/go-ffmpeg)
+[![codecov](https://codecov.io/gh/donghquinn/go-ffmpeg/branch/main/graph/badge.svg)](https://codecov.io/gh/donghquinn/go-ffmpeg)
 
 A small, dependency-free Go wrapper around the `ffmpeg` and `ffprobe` CLI tools.
 Failures come back as structured Go errors you can match with `errors.Is`
